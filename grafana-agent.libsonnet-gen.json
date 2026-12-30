@@ -1,0 +1,10 @@
+{
+  "description": "grafana-agent jsonnet library",
+  "groups": "grafana.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/grafana/agent",
+    "crdPath": "operations/agent-static-operator/crds",
+    "versionLimit": 4
+  }
+}
